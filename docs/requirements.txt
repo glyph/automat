@@ -91,7 +91,7 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-twisted==26.4.0
+twisted==26.10.0rc1
     # via pydoctor
 typing-extensions==4.16.0
     # via twisted
